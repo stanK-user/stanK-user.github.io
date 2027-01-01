@@ -1,13 +1,27 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>stanK-Tones</title>
     <link>http://localhost:1313/</link>
     <description>Recent content on stanK-Tones</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 31 Dec 2025 12:27:19 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:27:19 -0500</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Best of 2026</title>
+      <link>http://localhost:1313/posts/best-of-2026/</link>
+      <pubDate>Thu, 31 Dec 2026 12:27:19 -0500</pubDate>
+      <guid>http://localhost:1313/posts/best-of-2026/</guid>
+      <description>&lt;p&gt;This is my list of albums to check out from 2026!&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Forgotten Favorites of 2025</title>
+      <link>http://localhost:1313/posts/2025_forgottn_favs/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/2025_forgottn_favs/</guid>
+      <description>&lt;p&gt;Albums that snuck under my radar in 2025&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Best of 2025</title>
       <link>http://localhost:1313/posts/best-of-2025/</link>
